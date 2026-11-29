@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#090d16">
+<link rel="manifest" href="manifest.json">
 <title>Soldier Showdown v4.4 — HTML5 Fighting Game</title>
 <style>
 :root{--gold:#f6b82e;--blue:#24a9ff;--red:#ff4242;--panel:#111827;--ink:#f7f8fb}
@@ -2562,5 +2563,6 @@ window.__showdownV4=Object.assign(window.__showdownV4||{},{ladder:ladderState,st
 
 
 </script>
+<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){});});}</script>
 </body>
 </html>
