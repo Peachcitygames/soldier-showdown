@@ -600,11 +600,11 @@ footer{font-size:10px;color:#758398;text-align:center;padding:4px 8px 7px;flex-s
 <script>
 /* SOLDIER SHOWDOWN v4.4 — plain top-level classic script (no IIFE). Test hooks: showScreen('game'), act('kick'), act2('kick'), setOpponentById(id), stickPush('left'), stickPush2('left'), stickRelease(), togglePause(), startVsFlow(), toggleRecording(), startLadderFlow(), ladderState(), startLadderStage(), showLadderScreen(), showChampion(). */
 /* v3.7 ADS — Google AdSense, Ad Placement API (H5 Games Ads), mirroring Evasion S 1.1.
-   - publisherId is Solis's real AdSense property code. bannerSlot is EMPTY on purpose:
-     no banner ad unit has been created yet — do NOT invent an ID. Until AdSense approves
-     the site AND a banner ad unit exists, the menu banner shows a Peach City Games
-     house promo and the rewarded button stays hidden. The ads earn $0 until then;
-     that is expected, not a defect.
+   - publisherId is Solis's real AdSense property code. bannerSlot is Showdown's own
+     ad unit 'Soldier Showdown Ad Center' (5542017898), created 2026-11-29. Until
+     AdSense approves the site, the menu banner shows a Peach City Games house promo
+     and the rewarded button stays hidden. The ads earn $0 until then; that is
+     expected, not a defect.
    - The AdSense script is loaded DYNAMICALLY only when publisherId is set (never a
      static <script src>), so the game works fully offline from file:// with no errors
      when the script cannot load.
@@ -623,7 +623,7 @@ footer{font-size:10px;color:#758398;text-align:center;padding:4px 8px 7px;flex-s
 const AD_CONFIG={
  provider:'Google AdSense \u2014 Ad Placement API (H5 Games Ads)',
  publisherId:'ca-pub-6077643597972939',
- bannerSlot:'',
+ bannerSlot: '5542017898',
  testMode:false,
  rewardedReward:'FULL POWER (100) for next fight'
 };
