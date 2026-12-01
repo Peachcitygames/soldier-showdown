@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#090d16">
 <link rel="manifest" href="manifest.json">
-<title>Soldier Showdown v4.4 — HTML5 Fighting Game</title>
+<title>Soldier Showdown v4.5 — HTML5 Fighting Game</title>
 <style>
 :root{--gold:#f6b82e;--blue:#24a9ff;--red:#ff4242;--panel:#111827;--ink:#f7f8fb}
 *{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;background:#070a10;color:var(--ink);font-family:Arial,Helvetica,sans-serif;overflow:hidden}
@@ -598,7 +598,7 @@ footer{font-size:10px;color:#758398;text-align:center;padding:4px 8px 7px;flex-s
 
 </script>
 <script>
-/* SOLDIER SHOWDOWN v4.4 — plain top-level classic script (no IIFE). Test hooks: showScreen('game'), act('kick'), act2('kick'), setOpponentById(id), stickPush('left'), stickPush2('left'), stickRelease(), togglePause(), startVsFlow(), toggleRecording(), startLadderFlow(), ladderState(), startLadderStage(), showLadderScreen(), showChampion(). */
+/* SOLDIER SHOWDOWN v4.5 — plain top-level classic script (no IIFE). Test hooks: showScreen('game'), act('kick'), act2('kick'), setOpponentById(id), stickPush('left'), stickPush2('left'), stickRelease(), togglePause(), startVsFlow(), toggleRecording(), startLadderFlow(), ladderState(), startLadderStage(), showLadderScreen(), showChampion(). */
 /* v3.7 ADS — Google AdSense, Ad Placement API (H5 Games Ads), mirroring Evasion S 1.1.
    - publisherId is Solis's real AdSense property code. bannerSlot is Showdown's own
      ad unit 'Soldier Showdown Ad Center' (5542017898), created 2026-11-29. Until
@@ -2283,10 +2283,10 @@ $("againBtn").addEventListener("click",primeMusic);
    ===================================================================== */
 
 /* ---- v4.0 VIP — $3.99/YEAR yearly pass (Microsoft Store in-app purchase).
-   Store product: NONE EXISTS YET for Showdown — VIP_STORE_PRODUCT_ID is an
-   EMPTY placeholder on purpose. Do NOT invent an ID; fill it when the
-   add-on is created in Partner Center, then restoreVipFromStore() will
-   pick up existing purchases. Pattern mirrors Evasion S 1.1 (StoreContext
+   Store product: Showdown VIP Pass, Store ID 9NVRHGHF8G72 ($3.99/year
+   subscription), published in the Microsoft Store 2026-12-01. Wired in
+   v4.5; restoreVipFromStore() picks up existing purchases. Pattern mirrors
+   Evasion S 1.1 (StoreContext
    + requestPurchaseAsync, status 0/1 = success, 2 = cancelled).
    WEB BEHAVIOUR: no Store context on the web, so BUY shows that VIP is a
    $3.99/year Microsoft Store purchase. There is NO free/demo grant and NO
@@ -2295,7 +2295,7 @@ $("againBtn").addEventListener("click",primeMusic);
    purchase exists; Solis must decide on a test path. */
 const VIP_KEY="soldierShowdownVip";
 const VIP_PRICE_LABEL="$3.99/year";
-const VIP_STORE_PRODUCT_ID=""; /* PLACEHOLDER — no Showdown Store add-on exists yet. Do NOT invent an ID. */
+const VIP_STORE_PRODUCT_ID="9NVRHGHF8G72"; /* Showdown VIP Pass — published in the Microsoft Store 2026-12-01. */
 const VIP_LOCKED_FIGHTERS=["caroll","atom"];
 const VIP_LOCKED_MAPS=[4,5];
 let vipActive=false;
