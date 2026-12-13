@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#090d16">
-<title>Soldier Showdown v4.8 — HTML5 Fighting Game</title>
+<title>Soldier Showdown v4.10 — HTML5 Fighting Game</title>
 <style>
 :root{--gold:#f6b82e;--blue:#24a9ff;--red:#ff4242;--panel:#111827;--ink:#f7f8fb}
 *{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;background:#070a10;color:var(--ink);font-family:Arial,Helvetica,sans-serif;overflow:hidden}
@@ -469,7 +469,7 @@ setTimeout(finish,3000);p.addEventListener('pointerdown',finish);document.addEve
  <div class="roster" id="vsRoster"></div>
  <div class="map-grid" id="vsMapGrid" style="display:none"></div>
  <div class="selection-actions"><button class="secondary" id="vsBackBtn">BACK</button><button class="primary" id="vsStartBtn" style="display:none">START VS FIGHT</button></div>
- <div class="vs-keys">P1: WASD move · J punch · K kick · L special · U finisher · 1/2/3 abilities · X spin · C sweep · V jump<br>P2: ARROWS move · , punch · . kick · / special · ' finisher · ; [ ] abilities · B jump · N spin · M sweep</div>
+ <div class="vs-keys">P1: A left · S block · D jump · F right · G punch · H kick · J spin · K sweep · L special · U finisher · 1/2/3 abilities<br>P2: ARROWS move · , punch · . kick · / special · ' finisher · ; [ ] abilities · B jump · N spin · M sweep</div>
  <div style="text-align:center;padding:6px 0 22px"><button class="menu-btn" id="vsVipBtn" onclick="showVipPrompt()">🔒 GET VIP · $3.99/YR</button></div>
 </section>
 <section id="ladder" class="screen">
@@ -581,8 +581,8 @@ setTimeout(finish,3000);p.addEventListener('pointerdown',finish);document.addEve
    </div>
   </div>
  </div>
- <div class="keys-hint">KEYS — A/F or ◀ ▶ move · W jump · S block · J punch · K kick · L special · 1/2/3 abilities · U finisher · P pause · X spin kick · C sweep · V jump attack</div>
- <div id="pcControls" style="width:min(100%,950px);margin:6px auto 0;padding:8px 10px;border:1px solid rgba(255,213,79,.45);border-radius:12px;background:rgba(10,14,22,.85);color:#ffe9a8;font:700 12px/1.7 system-ui,sans-serif;text-align:center;letter-spacing:.04em">PC PLAYERS — <span style="color:#fff">A</span> LEFT &nbsp; <span style="color:#fff">S</span> BLOCK &nbsp; <span style="color:#fff">D</span> JUMP &nbsp; <span style="color:#fff">F</span> RIGHT &nbsp;|&nbsp; <span style="color:#fff">G</span> PUNCH &nbsp; <span style="color:#fff">H</span> KICK &nbsp; <span style="color:#fff">J</span> SPIN &nbsp; <span style="color:#fff">K</span> SWEEP &nbsp; <span style="color:#fff">L</span> SPECIAL &nbsp; <span style="color:#fff">U</span> FINISHER &nbsp; <span style="color:#fff">1 2 3</span> ABILITIES</div><div class="keys-hint" id="vsKeysHint">P2 KEYS — ◀ ▶ move · ▲ jump · ▼ block · , punch · . kick · / special · ' finisher · ; [ ] abilities · N spin · M sweep · B jump</div>
+ <div class="keys-hint">KEYS — A left · S block · D jump · F right · G punch · H kick · J spin · K sweep · L special · U finisher · 1/2/3 abilities</div>
+ <div id="pcControls" style="width:min(100%,950px);margin:6px auto 0;padding:8px 10px;border:1px solid rgba(255,213,79,.45);border-radius:12px;background:rgba(10,14,22,.85);color:#ffe9a8;font:700 12px/1.7 system-ui,sans-serif;text-align:center;letter-spacing:.04em">PC PLAYERS — <span style="color:#fff">A</span> LEFT &nbsp; <span style="color:#fff">S</span> BLOCK &nbsp; <span style="color:#fff">D</span> JUMP &nbsp; <span style="color:#fff">F</span> RIGHT &nbsp;|&nbsp; <span style="color:#fff">G</span> PUNCH &nbsp; <span style="color:#fff">H</span> KICK &nbsp; <span style="color:#fff">J</span> SPIN &nbsp; <span style="color:#fff">K</span> SWEEP &nbsp; <span style="color:#fff">L</span> SPECIAL &nbsp; <span style="color:#fff">U</span> FINISHER &nbsp; <span style="color:#fff">1 2 3</span> ABILITIES</div><div class="keys-hint" id="vsKeysHint">P2 KEYS — A left · S block · D jump · F right · G punch · H kick · J spin · K sweep · L special · U finisher · 1/2/3 abilities</div>
 </section>
 <footer>Prototype build • Original Soldier Showdown game concept</footer>
 </div>
